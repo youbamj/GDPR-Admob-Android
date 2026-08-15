@@ -1,3 +1,5 @@
+
+
 # GDPR Android Admob Library
 Class helper to easily interact with google consent SDK easily made with LOVE :heart: :earth_africa:.
 
@@ -26,7 +28,7 @@ Demo version app has been added for a better explanation of the library.
 ![Publisher Id](http://lh3.googleusercontent.com/jbo5TVXuXU0DEHD3dfyutomLUTtsKTkg9LunCXh8R_DTv7T__91P0e4KLtAt9foPzQ=w895)
 [Source](https://support.google.com/admob/answer/2784578?hl=en)
 
-> To get the device id you have to initialize an adrequest
+> To get the device id you have to initialize an AdRequest
 
 **Java**
 ```java
